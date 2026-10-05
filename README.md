@@ -39,36 +39,24 @@ on **Paper Black** or **Ink**, the same page with the colour drained out.
   <img src="docs/media/notion-flow.png" alt="Three sources — Gmail, RSS feeds, and links you share, paste or capture with the widget. Claude files the mail into Notion's Sources and Reading List, which syncs both ways with DuskRead; feeds and shared links reach the app directly, never touching Notion. The app caches everything, reads offline, and reads articles aloud on the phone">
 </p>
 
-- **Notion curates, if you want it to.** Claude files inbox newsletters into
-  the reading list, and only rows ticked `Saved` reach the phone. Blogs with a
-  working feed are fetched straight from the source and never wait on Notion.
-  Saved links and followed blogs sync both ways in the background, and only
-  when something on either side changed — see
-  [docs/architecture.md](docs/architecture.md) for the schema and sync rules.
-  The app is complete without it.
-- **Save it however it reaches you** — any app's share sheet, the home-screen
-  widget, or the paste field on Saved behind **Add**.
-- **Home is the week.** New posts from the blogs you follow, each as a card
-  carrying a line on what it says — the piece's own opening, or an on-device
-  summary once there is one.
-- **Reads offline.** Every screen renders from local storage; a feed with
-  full-content RSS is cached whole at sync time, so most articles were
-  already on the phone before you tapped them.
-- **Following is the blogs at a glance.** A cloud of short names —
-  "Android", not "Android Developers Blog" — set larger the more posts are
-  new, over a slider of a few recent posts from different blogs that changes
-  daily. Tap a name for its posts, or search across every blog and post.
-- **Saved is a queue and a record.** Unread leads as a slider of cards, each
-  with the page's own description; what you've read stays a list underneath.
-  Search a title, host or topic.
-- **On-device summaries and reading aloud.** Long articles get a one-tap
-  summary via Gemini Nano, and Home fills a few of its cards in by itself
-  where the model is already on the phone; it can also read an article aloud
-  with its own text-to-speech, or the whole unread week one post after
-  another, with the phone locked. Both are absent on hardware that can't run
-  them, and a read that can't happen says why instead of staying silent.
-- **A focus timer** that behaves like an alarm, not a widget — a real system
-  notification and vibration when the interval ends, phone face-down.
+- **Notion is optional.** Claude files inbox newsletters into your reading
+  list and the ticked ones reach the phone, syncing both ways in the
+  background. Without it the app is still complete. See
+  [docs/architecture.md](docs/architecture.md) for the schema.
+- **Save from anywhere.** The share sheet, the home-screen widget, or paste a
+  link on Saved.
+- **Home is the week.** New posts from the blogs you follow, each with a line
+  on what it says.
+- **Following at a glance.** Blog names as a cloud, bigger the more is new,
+  over a daily slider of recent posts. Search every blog and post.
+- **Saved is a queue and a record.** Unread links lead as a slider of cards;
+  what you've read stays a list below.
+- **Reads offline.** Every screen renders from local storage, and most
+  articles are cached before you tap them.
+- **Listens and summarises.** One-tap summaries via Gemini Nano, and any post,
+  or the whole unread week, read aloud with the phone locked.
+- **A focus timer** that acts like an alarm: system notification and
+  vibration when time is up.
 
 ## Getting started
 
