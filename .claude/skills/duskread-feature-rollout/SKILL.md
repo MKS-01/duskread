@@ -36,7 +36,7 @@ something that has broken before.
 
 ## Step 4: the landing page lives in another repo
 
-`https://duskread.mksbrew.dev` is **not this repo**. Its source is
+`https://mksbrew.dev/hacks/duskread/` is **not this repo**. Its source is
 `sites/duskread/index.html` in `~/Desktop/C0D3/mksbrew` (or wherever that
 clone sits — `find ~/Desktop -maxdepth 3 -type d -name mksbrew`). Before
 touching it:

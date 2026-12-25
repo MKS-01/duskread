@@ -51,7 +51,7 @@ The landing page used to live in this repo at `docs/design-system/` (a
 three-act visual-language reference: Concept, Walkthrough, How it works,
 plus a token table) and deploy to GitHub Pages. As of September 2026 that
 page moved to the `mksbrew` monorepo, served from there at
-https://duskread.mksbrew.dev — **this repo no longer carries the landing
+https://mksbrew.dev/hacks/duskread/ — **this repo no longer carries the landing
 page source, its deploy workflow, or the tokens reference.** Edit the page
 in `mksbrew`, not here. Its structure has since changed there (rewritten
 as a product pitch page the same month) and can drift from what this repo

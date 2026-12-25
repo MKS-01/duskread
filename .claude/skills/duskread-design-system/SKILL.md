@@ -2,7 +2,7 @@
 name: duskread-design-system
 description: Use when building a new UI flow or making a visual fix anywhere in
   this DuskRead app — a new screen, a restyled row, an icon button, a colour or
-  spacing tweak. Points at https://duskread.mksbrew.dev as the visual
+  spacing tweak. Points at https://mksbrew.dev/hacks/duskread/ as the visual
   source of truth and gives the reusable Compose patterns already shipped
   (ListRow, AppTextField, EyebrowHeader, the bordered icon-button shape, the
   one-accent rule) so new work reuses what exists instead of hand-rolling a
@@ -18,7 +18,7 @@ screen rather than introducing a second system next to the first.
 
 ## Source of truth
 
-- **https://duskread.mksbrew.dev** — open it in a browser. The landing page
+- **https://mksbrew.dev/hacks/duskread/** — open it in a browser. The landing page
   and the visual language in one, in three acts: Concept, a six-screen
   Walkthrough, and How it works (curation, the shell, and a compact
   colour/type/icon/motion summary linking to the tokens reference). Every

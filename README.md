@@ -40,8 +40,8 @@ on **Paper Black** or **Ink**, the same page with the colour drained out.
 </p>
 
 - **Notion is optional.** Claude files inbox newsletters into your reading
-  list and the ticked ones reach the phone, syncing both ways in the
-  background. Without it the app is still complete. See
+  list, and the rows you tick reach the phone. Saved links and followed blogs
+  sync both ways. The app is complete without it; see
   [docs/architecture.md](docs/architecture.md) for the schema.
 - **Save from anywhere.** The share sheet, the home-screen widget, or paste a
   link on Saved.
@@ -75,7 +75,7 @@ token in Settings.
 |---|---|
 | **JDK** | 17 or newer |
 | **Android** | 12 and up (`minSdk` 31, compile/target 36) |
-| **Gradle** | 9.3.1, via the wrapper |
+| **Gradle** | 9.6.0, via the wrapper |
 | **For summaries** | A phone with **AICore** — Pixel 9+, Galaxy S24+ and similar. No emulator has it |
 | **For iOS** | Xcode and [XcodeGen](https://github.com/yonaskolb/XcodeGen); iOS 18 and up |
 
@@ -94,26 +94,18 @@ minutes or more; incremental after that.
 
 ## One core, two UIs
 
-One `commonMain` source set holds the libraries, the ranking, the sync and the
-Compose UI itself, shared between Android and iOS; storage, audio, the
-summariser, the focus timer and the HTTP client are `expect`/`actual` pairs
-behind it, on [Kotlin](https://kotlinlang.org/) 2.3 and
-[Ktor](https://ktor.io/) 3.1. Feed posts and saved links live in on-device
-SQLite through [SQLDelight](https://sqldelight.github.io/sqldelight/) 2.4, a
-row each, so a save writes one row rather than the whole list.
-Android draws that Compose UI directly with
-[Compose Multiplatform](https://www.jetbrains.com/compose-multiplatform/) 1.11
-and [Haze](https://github.com/chrisbanes/haze) for the floating-bar blur; iOS
-is the one platform that composes its own, in
-[SwiftUI](https://developer.apple.com/xcode/swiftui/) over `iosMain/bridge/`,
-taking its colours, type, spacing, motion and icon paths from the same Kotlin
-token layer rather than a second copy of them. Summaries run on-device via
-[ML Kit GenAI](https://developer.android.com/ai) / Gemini Nano; reading aloud
-is Android's own `TextToSpeech`, and `AVSpeechSynthesizer` on iOS through the
-same shared `Flow<SpeechProgress>` contract; the optional Readback tab queries
-[readback](https://github.com/MKS-01/readback)'s `library.db` read-only,
-Android-only for now. No navigation library, no ViewModel, no DI — a ceiling
-chosen on purpose.
+The libraries, ranking, sync and Compose UI live in one `commonMain` source
+set, on [Kotlin](https://kotlinlang.org/) 2.3,
+[Compose Multiplatform](https://www.jetbrains.com/compose-multiplatform/) 1.11,
+[Ktor](https://ktor.io/) 3.1 and
+[SQLDelight](https://sqldelight.github.io/sqldelight/) 2.4. Android draws that
+UI; iOS draws its own in
+[SwiftUI](https://developer.apple.com/xcode/swiftui/) from the same design
+tokens. Summaries run on-device with
+[Gemini Nano](https://developer.android.com/ai), reading aloud uses each
+platform's own voice, and the optional Readback tab (Android only) reads
+[readback](https://github.com/MKS-01/readback)'s library. No navigation
+library, ViewModel or DI, on purpose.
 
 <p align="center">
   <img src="docs/media/kmp-architecture.png" alt="commonMain holds the business logic (data, links, notion, pomodoro, reader, speech, summary), the Compose UI itself, and the design tokens. Android draws that Compose UI directly through platform actuals. iOS goes through iosMain/bridge/, which wraps AppGraph in an observable, Obj-C-safe layer, and iosApp draws its own SwiftUI from the same tokens">

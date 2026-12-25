@@ -575,5 +575,5 @@ would be ceremony, and their absence is deliberate rather than pending.
 ## Where to look next
 
 - `README.md` — what the app is and how to build it
-- https://duskread.mksbrew.dev — the app's own page: what it's for, and the
+- https://mksbrew.dev/hacks/duskread/ — the app's own page: what it's for, and the
   screens in Paper Black
