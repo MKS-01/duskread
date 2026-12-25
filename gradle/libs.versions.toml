@@ -7,7 +7,7 @@ app = "1.3.0"
 # versionCode on Android, CFBundleVersion on iOS: must rise with every release
 # for a sideloaded upgrade to install over the last one.
 appBuild = "4"
-agp = "9.0.1"
+agp = "9.4.1"
 android-compileSdk = "36"
 # 31 (Android 12). It was 26, which ML Kit GenAI's manifest forced; 31 is
 # chosen rather than forced. Nothing this app is for runs on a phone that old:
