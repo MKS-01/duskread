@@ -45,21 +45,18 @@ What it does    one bold-lead bullet per pillar, not a ### and a paragraph
                 each — this is a public README, not the landing page
 Getting started clone + installDebug, the requirements table, the collapsed
                 "other three targets" block
-How it's built  one paragraph of prose (stack + platform caveats folded in),
-                the lint commands, then a line linking the design system and
-                a line linking docs/architecture.md — no subheadings
-Licence         MIT, then a one-line footer sub saying this is a personal
-                project built for learning and its own author's use
+How it's built  one paragraph of prose (stack + platform caveats folded in)
+                and the lint commands — no subheadings
+Licence         MIT, and nothing after it
 ```
 
 **There is no Contributing section.** It existed, briefly — a "what to run
 before touching the code" note plus the verify commands — and was cut
-outright rather than kept solicitation-free, because a heading titled
-*Contributing* reads as an invitation no matter how the prose under it is
-worded. What it's for instead is one `<sub>` line in the footer, beside
-"Built agent-first with Claude Code": a plain statement, not a pitch. If the
-verify commands are worth keeping somewhere, `CLAUDE.md` is where they
-belong — this is not a section to bring back.
+outright: a heading titled *Contributing* reads as an invitation however the
+prose under it is worded. Verify commands belong in `CLAUDE.md`.
+
+The closing links, the "no tests yet" line and the footer subs were removed on
+purpose too. Don't bring them back.
 
 **The opening line is the piece to protect.** A short, plain sentence or
 two — what lands in the list, then what reading looks like. Not a scene to
@@ -94,8 +91,6 @@ grep -rn jvmToolchain --include=build.gradle.kts .
 - **Requirements table** — JDK, `minSdk`/compile/target, the Gradle version.
 - **Tech stack paragraph** — Compose Multiplatform, Kotlin and Ktor versions.
 - **Badges** — the `Android 12+` badge tracks `android-minSdk`.
-- **"No tests yet."** — still true while `commonTest` has no sources
-  (`CLAUDE.md`); if that changes, this line and `CLAUDE.md` change together.
 - **Module names in prose** — the pillars map to real directories under
   `composeApp/src/commonMain/kotlin/dev/mks/duskread/`. `ls` it; a package
   present there and absent from the README is the usual reason to be editing.

@@ -116,20 +116,6 @@ library, ViewModel or DI, on purpose.
 ./gradlew ktlintFormat
 ```
 
-No tests yet — a build that succeeds is the start of checking a change, not
-the end of it.
-
-**[mksbrew.dev/hacks/duskread](https://mksbrew.dev/hacks/duskread/)** — the app's own page:
-what it's for, and the screens in Paper Black.
-**[docs/architecture.md](docs/architecture.md)** — how the pieces connect,
-the Notion schema, on-device storage and when a sync happens.
-
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
-
-<p align="center">
-  <sub>A personal project, built for learning and for its own author to use</sub><br>
-  <sub>Built agent-first with <a href="https://claude.ai/code">Claude Code</a></sub><br>
-  <sub>The synced-audio Readback tab is a separate, optional open-source project: <a href="https://github.com/MKS-01/readback">readback</a></sub>
-</p>
