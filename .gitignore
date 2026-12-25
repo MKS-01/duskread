@@ -43,3 +43,6 @@ kotlin-js-store/*
 # OS
 .DS_Store
 Thumbs.db
+
+# AppScreenMap crawl output
+runs/
