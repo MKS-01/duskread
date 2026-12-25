@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://duskread.mksbrew.dev">See it</a> &nbsp;·&nbsp;
+  <a href="https://mksbrew.dev/hacks/duskread/">See it</a> &nbsp;·&nbsp;
   <a href="docs/architecture.md">How it fits together</a> &nbsp;·&nbsp;
   <a href="#getting-started">Run it</a>
 </p>
@@ -139,7 +139,7 @@ chosen on purpose.
 No tests yet — a build that succeeds is the start of checking a change, not
 the end of it.
 
-**[duskread.mksbrew.dev](https://duskread.mksbrew.dev)** — the app's own page:
+**[mksbrew.dev/hacks/duskread](https://mksbrew.dev/hacks/duskread/)** — the app's own page:
 what it's for, and the screens in Paper Black.
 **[docs/architecture.md](docs/architecture.md)** — how the pieces connect,
 the Notion schema, on-device storage and when a sync happens.
